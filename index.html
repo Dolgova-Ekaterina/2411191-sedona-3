@@ -5,13 +5,13 @@
     <meta charset="utf-8" />
     <title>HTML Academy: Седона</title>
     <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" sizes="32x32" href="styles/styles.css" />
   </head>
 
   <body>
     <div class="page">
       <header class="header">
-        <a class="logo-link" href="#">
+        <a class="logo-link" href="index.html">
           <img class="logo-link__img" src="images/logo-sedona.svg" width="140" height="70"
             alt="Логотип города Седона" />
         </a>
@@ -31,15 +31,16 @@
         <nav class="nav-user">
           <ul class="nav-user__list">
             <li class="nav-user__item">
-              <a class="nav-user__link" href="#"><span class="visually-hidden">Поиск по сайту</span></a>
+              <a class="nav-user__link nav-user__link--search" href="#"><span class="visually-hidden">Поиск по
+                  сайту</span></a>
             </li>
             <li class="nav-user__item">
-              <a class="nav-user__link" href="#"><span class="nav-user__count">12</span><span
+              <a class="nav-user__link nav-user__link--like" href="#"><span class="nav-user__count">12</span><span
                   class="visually-hidden">Мне понравилось</span>
               </a>
             </li>
           </ul>
-          <a class="nav-user__link button" href="#">Хочу сюда!</a>
+          <a class="nav-user__button button" href="#">Хочу сюда!</a>
         </nav>
       </header>
 
@@ -62,36 +63,46 @@
           </p>
           <ul class="features__list features-list">
             <li class="features-list__item features-list__item--dark">
-              <h3 class="features-list__title">Настоящий городок</h3>
-              <p class="features-list__text  features-list__text--dark">
-                Седона — не аттракцион для туристов, там течёт своя жизнь
-              </p>
+              <div class="features-list__wrraper">
+                <h3 class="features-list__title">Настоящий городок</h3>
+                <p class="features-list__text  features-list__text--dark">
+                  Седона — не аттракцион для туристов, там течёт своя жизнь
+                </p>
+              </div>
               <img class="features-list__img" src="images/view-city.jpg" width="800" height="385"
                 alt="Вид из гостиницы" />
             </li>
-            <li class="features-list__item">
-              <h3 class="features-list__title">Небольшая площадь</h3>
-              <p class="features-list__text">
-                Все достопримечательности находятся очень близко
-              </p>
+            <li class="features-list__item features-list__item--normal">
+              <div class="features-list__wrraper features-list__wrraper--light">
+                <h3 class="features-list__title">Небольшая площадь</h3>
+                <p class="features-list__text">
+                  Все достопримечательности находятся очень близко
+                </p>
+              </div>
             </li>
             <li class="features-list__item features-list__item--light">
-              <h3 class="features-list__title">Красивая дорога</h3>
-              <p class="features-list__text">
-                Ехать в Седону из Лас-Вегаса совсем не скучно!
-              </p>
+              <div class="features-list__wrraper features-list__wrraper--light">
+                <h3 class="features-list__title">Красивая дорога</h3>
+                <p class="features-list__text">
+                  Ехать в Седону из Лас-Вегаса совсем не скучно!
+                </p>
+              </div>
             </li>
-            <li class="features-list__item">
-              <h3 class="features-list__title">Мало туристов</h3>
-              <p class="features-list__text">
-                Большинство едет в Гранд Каньон и толпится там
-              </p>
+            <li class="features-list__item features-list__item--normal">
+              <div class="features-list__wrraper features-list__wrraper--light">
+                <h3 class="features-list__title">Мало туристов</h3>
+                <p class="features-list__text">
+                  Большинство едет в Гранд Каньон и толпится там
+                </p>
+              </div>
             </li>
-            <li class="features-list__item features-list__item--dark">
-              <h3 class="features-list__title">Там есть мост дьявола</h3>
-              <p class="features-list__text features-list__text--dark">
-                Да, по нему можно пройти! Если вы осмелитесь, разумеется
-              </p>
+            <li class="features-list__item features-list__item--dark features-list__item--dark--reverse">
+              <div class="features-list__wrraper">
+                <h3 class="features-list__title">Там есть мост дьявола</h3>
+                <p class="features-list__text features-list__text--dark">
+                  Да, по нему можно пройти! Если вы осмелитесь, разумеется
+                </p>
+              </div>
               <img class="features-list__img" src="images/view-desert.jpg" width="800" height="385"
                 alt="Вид на каньон" />
             </li>
@@ -106,26 +117,25 @@
             Опытный персонал и качественное обслуживание!
           </p>
           <ul class="services__list services-list">
-            <li class="services-list__item services-list__item--light">
-              <span class="services-list__icon services-list__icon--home"></span>
+            <li class="services-list__item services-list__item--light services-list__item--home">
               <h3 class="services-list__title">Жильё</h3>
               <p class="services-list__text">
-                Рекомендуем пожитьв настоящем мотеле, всё как в кино!
+                Рекомендуем пожить<br>
+                в настоящем мотеле, <br>
+                всё как в кино!
               </p>
             </li>
-            <li class="services-list__item">
-              <span class="services-list__icon services-list__icon--food"></span>
+            <li class="services-list__item services-list__item--food">
               <h3 class="services-list__title">Еда</h3>
               <p class="services-list__text">
-                Всегда заказывайте топовый фирменный бургер, вы не
+                Всегда заказывайте<br> топовый фирменный бургер, вы не
                 разочаруетесь!
               </p>
             </li>
-            <li class="services-list__item services-list__item--light">
-              <span class="services-list__icon services-list__icon--present"></span>
+            <li class="services-list__item services-list__item--light services-list__item--present">
               <h3 class="services-list__title">Сувениры</h3>
               <p class="services-list__text">
-                Не только китайского, но и настоящего местного производства!
+                Не только китайского,<br> но и настоящего местного производства!
               </p>
             </li>
           </ul>
@@ -133,8 +143,8 @@
 
         <section class="search">
           <h2 class="search__title title">Заинтересовались?</h2>
-          <p class="search__text">
-            Укажите предполагаемые даты поездки,и мы покажем вам лучшие
+          <p class="search__text text">
+            Укажите предполагаемые даты поездки,<br>и мы покажем вам лучшие
             предложения гостиниц в Седоне
           </p>
           <button class="search__link button" type="button">
@@ -148,10 +158,9 @@
             Только полезная информация и никакого спама, честное бойскаутское!
           </p>
           <form class="subscription__form form-sub" action="https://echo.htmlacademy.ru/" method="post">
-            <label class="form-sub__name" for="email">
-              <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email" required />
+            <label class="visually-hidden" for="email">Поле ввода для имейла
             </label>
-
+            <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email" required />
             <button class="form-sub__button button" type="submit">
               Подписаться
             </button>

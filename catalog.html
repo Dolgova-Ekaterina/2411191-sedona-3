@@ -5,13 +5,13 @@
         <meta charset="utf-8">
         <title>HTML Academy: Каталог Седона</title>
         <link rel="icon" href="favicon.ico">
-        <link rel="stylesheet" href="styles/styles.css">
+        <link rel="stylesheet" sizes="32x32" href="styles/styles.css">
     </head>
 
     <body>
         <div class="page">
             <header class="header">
-                <a class="logo-link" href="#">
+                <a class="logo-link" href="index.html">
                     <img class="logo-link__img" src="images/logo-sedona.svg" width="140" height="70"
                         alt="Логотип города Седона">
                 </a>
@@ -33,18 +33,17 @@
                 <nav class="nav-user">
                     <ul class="nav-user__list">
                         <li class="nav-user__item">
-                            <a class="nav-user__link" href="#">
-                                <span class="visually-hidden">Поиск по сайту</span>
-                            </a>
+                            <a class="nav-user__link nav-user__link--search" href="#"><span
+                                    class="visually-hidden">Поиск по сайту</span></a>
                         </li>
                         <li class="nav-user__item">
-                            <a class="nav-user__link" href="#">
-                                <span class="nav-user__count">12</span>
-                                <span class="visually-hidden">Мне понравилось</span>
+                            <a class="nav-user__link nav-user__link--like" href="#"><span
+                                    class="nav-user__count">12</span><span class="visually-hidden">Мне
+                                    понравилось</span>
                             </a>
                         </li>
                     </ul>
-                    <a class="nav-user__link button" href="#">Хочу сюда!</a>
+                    <a class="nav-user__button button" href="#">Хочу сюда!</a>
                 </nav>
             </header>
 
@@ -66,7 +65,7 @@
                     </nav>
 
                     <form class="filter__form form" action="https://echo.htmlacademy.ru/" method="get">
-                        <fieldset class="form__wrapper">
+                        <fieldset class="form__wrapper form__wrapper--min">
                             <legend class="form__title">Инфраструктура:</legend>
                             <ul class="form__list">
                                 <li class="form__item">
@@ -90,7 +89,7 @@
                             </ul>
                         </fieldset>
 
-                        <fieldset class="form__wrapper">
+                        <fieldset class="form__wrapper form__wrapper--min">
                             <legend class="form__title">Тип жилья:</legend>
                             <ul class="form__list">
                                 <li class="form__item">
@@ -122,16 +121,16 @@
                             <ul class="form__list price">
                                 <li class="price__item">
                                     <label class="price__label" for="start-price">
-                                        <input class="price__input" value="0" type="text" name="start-price"
-                                            id="start-price">
-                                        <span class="price__text">от</span>
+                                        <input class="price__input price__input--left" placeholder="0" type="text"
+                                            name="start-price" maxlength="7" id="start-price">
+                                        <span class="price__text price__text--left">от</span>
                                     </label>
                                 </li>
                                 <li class="price__item">
                                     <label class="price__label" for="finish-price">
-                                        <input class="price__input" value="9000" type="text" name="finish-price"
-                                            id="finish-price">
-                                        <span class="price__text">до</span>
+                                        <input class="price__input price__input--right" placeholder="9000" type="text"
+                                            name="finish-price" maxlength="7" id="finish-price">
+                                        <span class="price__text price__text--right">до</span>
                                     </label>
                                 </li>
                             </ul>
@@ -163,8 +162,8 @@
                         <h3 class="catalog__result-title title">Найдено гостиниц: 38</h3>
 
                         <select class="catalog__control control" aria-label="Сортировка">
-                            <option class="control__option">Сначала дорогие</option>
                             <option class="control__option">Сначала дешевые</option>
+                            <option class="control__option">Сначала дорогие</option>
                         </select>
 
                         <ul class="catalog__view view">
@@ -332,9 +331,10 @@
                     </p>
 
                     <form class="subscription__form form-sub" action="https://echo.htmlacademy.ru/" method="post">
-                        <label class="form-sub__name" for="email">
-                            <input class="form-sub__input" id="email" placeholder="Ваш e-mail" type="email" required>
+                        <label class="visually-hidden" for="email">Поле ввода для имейла
                         </label>
+                        <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email"
+                            required />
 
                         <button class="form-sub__button button" type="submit">Подписаться</button>
                     </form>
