@@ -65,52 +65,61 @@
                     </nav>
 
                     <form class="filter__form form" action="https://echo.htmlacademy.ru/" method="get">
-                        <fieldset class="form__wrapper form__wrapper--min">
+                        <fieldset class="form__wrapper">
                             <legend class="form__title">Инфраструктура:</legend>
                             <ul class="form__list">
                                 <li class="form__item">
                                     <label class="form__label" for="pool">
-                                        <input class="form__input" type="checkbox" name="pool" id="pool" checked>
-                                        Бассейн
+                                        <input class="form__input visually-hidden" type="checkbox" name="pool" id="pool"
+                                            checked>
+                                        <span class="form__mark-checkbox"></span>
+                                        <span class="form__mark-text">Бассейн</span>
                                     </label>
                                 </li>
                                 <li class="form__item">
                                     <label class="form__label" for="parking">
-                                        <input class="form__input" type="checkbox" name="parking" id="parking" checked>
-                                        Парковка
+                                        <input class="form__input visually-hidden" type="checkbox" name="parking"
+                                            id="parking" checked>
+                                        <span class="form__mark-checkbox"></span>
+                                        <span class="form__mark-text">Парковка</span>
                                     </label>
                                 </li>
                                 <li class="form__item">
                                     <label class="form__label" for="wifi">
-                                        <input class="form__input" type="checkbox" name="wifi" id="wifi">
-                                        Wi-Fi
+                                        <input class="form__input visually-hidden" type="checkbox" name="wifi"
+                                            id="wifi">
+                                        <span class="form__mark-checkbox"></span>
+                                        <span class="form__mark-text">Wi-Fi</span>
                                     </label>
                                 </li>
                             </ul>
                         </fieldset>
 
-                        <fieldset class="form__wrapper form__wrapper--min">
-                            <legend class="form__title">Тип жилья:</legend>
+                        <fieldset class="form__wrapper">
+                            <legend class="form__title">Тип Жилья:</legend>
                             <ul class="form__list">
                                 <li class="form__item">
                                     <label class="form__label" for="hotel">
-                                        <input class="form__input" type="radio" name="type-house" value="hotel"
-                                            id="hotel" checked>
-                                        Гостиница
+                                        <input class="form__input visually-hidden" type="radio" name="type-house"
+                                            value="hotel" id="hotel" checked>
+                                        <span class="form__mark-radio"></span>
+                                        <span class="form__mark-text">Гостиница</span>
                                     </label>
                                 </li>
                                 <li class="form__item">
                                     <label class="form__label" for="motel">
-                                        <input class="form__input" type="radio" name="type-house" value="motel"
-                                            id="motel">
-                                        Мотель
+                                        <input class="form__input visually-hidden" type="radio" name="type-house"
+                                            value="motel" id="motel">
+                                        <span class="form__mark-radio"></span>
+                                        <span class="form__mark-text">Мотель</span>
                                     </label>
                                 </li>
                                 <li class="form__item">
                                     <label class="form__label" for="apartment">
-                                        <input class="form__input" type="radio" name="type-house" value="apartment"
-                                            id="apartment">
-                                        Апартаменты
+                                        <input class="form__input visually-hidden" type="radio" name="type-house"
+                                            value="apartment" id="apartment">
+                                        <span class="form__mark-radio"></span>
+                                        <span class="form__mark-text">Апартаменты</span>
                                     </label>
                                 </li>
                             </ul>
@@ -135,17 +144,15 @@
                                 </li>
                             </ul>
 
-                            <!--
-            <div class="form__range range">
-              <label class="range__label visually-hidden" for="price-min">Минимальная цена</label>
-              <input class="range__input range__input--min" type="range" id="price-min"
-                name="price-min" min="0" max="9000" value="200">
 
-              <label class="range__label visually-hidden" for="price-max">Максимальная цена</label>
-              <input class="range__input range__input--max" type="range" id="price-max"
-                name="price-max" min="0" max="9000" value="200">
-            </div>
-            -->
+                            <div class="form__range range">
+                                <input class="range__input range__input--min" type="range" min="0" max="9000"
+                                    value="300">
+
+                                <input class="range__input range__input--max" type="range" min="0" max="9000"
+                                    value="6900">
+                            </div>
+
                         </fieldset>
 
                         <div class="form__button">
@@ -168,7 +175,8 @@
 
                         <ul class="catalog__view view">
                             <li class="view__item">
-                                <a class="view__link view__link--tile" href="catalog.html?view=tile">
+                                <a class="view__link view__link--tile view__link--current" href="catalog.html?view=tile"
+                                    aria-current="">
                                     <span class="visually-hidden">Показать карточками</span>
                                 </a>
                             </li>
@@ -197,17 +205,17 @@
                             </a>
 
                             <!-- Сделаем гридами, уберем дивы -->
-                            <div class="product__descriptions">
+                            <div class="product__flex">
                                 <p class="product__descriptions-type">Гостиница</p>
                                 <p class="product__descriptions-price">От 4000 ₽</p>
                             </div>
 
-                            <div class="product__button">
+                            <div class="product__flex">
                                 <a class="product__button-more button" href="#">подробнее</a>
                                 <button class="product__button-like button" type="button">в избранное</button>
                             </div>
 
-                            <div class="product__rating">
+                            <div class="product__flex">
                                 <span class="product__rating-stars product__rating-stars--four">
                                     <span class="visually-hidden">Рейтинг 4 звезды</span>
                                 </span>
@@ -225,19 +233,19 @@
                                 <h3 class="product__title">Villas at Poco Diablo</h3>
                             </a>
 
-                            <div class="product__descriptions">
+                            <div class="product__flex">
                                 <p class="product__descriptions-type">Гостиница</p>
                                 <p class="product__descriptions-price">От 5000 ₽</p>
                             </div>
 
-                            <div class="product__button">
+                            <div class="product__flex">
                                 <a class="product__button-more button" href="#">подробнее</a>
                                 <button class="product__button-like product__button-like--current button" type="button">
                                     в избранном
                                 </button>
                             </div>
 
-                            <div class="product__rating">
+                            <div class="product__flex">
                                 <span class="product__rating-stars product__rating-stars--four">
                                     <span class="visually-hidden">Рейтинг 4 звезды</span>
                                 </span>
@@ -255,17 +263,17 @@
                                 <h3 class="product__title">Desert Quail Inn</h3>
                             </a>
 
-                            <div class="product__descriptions">
+                            <div class="product__flex">
                                 <p class="product__descriptions-type">Гостиница</p>
                                 <p class="product__descriptions-price">От 2500 ₽</p>
                             </div>
 
-                            <div class="product__button">
+                            <div class="product__flex">
                                 <a class="product__button-more button" href="#">подробнее</a>
                                 <button class="product__button-like button" type="button">в избранное</button>
                             </div>
 
-                            <div class="product__rating">
+                            <div class="product__flex">
                                 <span class="product__rating-stars product__rating-stars--three">
                                     <span class="visually-hidden">Рейтинг 3 звезды</span>
                                 </span>
@@ -283,17 +291,17 @@
                                 <h3 class="product__title">GreenTree Inn</h3>
                             </a>
 
-                            <div class="product__descriptions">
+                            <div class="product__flex">
                                 <p class="product__descriptions-type">Гостиница</p>
                                 <p class="product__descriptions-price">От 1500 ₽</p>
                             </div>
 
-                            <div class="product__button">
+                            <div class="product__flex">
                                 <a class="product__button-more button" href="#">подробнее</a>
                                 <button class="product__button-like button" type="button">в избранное</button>
                             </div>
 
-                            <div class="product__rating">
+                            <div class="product__flex">
                                 <span class="product__rating-stars product__rating-stars--two">
                                     <span class="visually-hidden">Рейтинг 4 звезды</span>
                                 </span>
@@ -304,7 +312,7 @@
 
                     <ul class="catalog__pagination pagination">
                         <li class="pagination__item">
-                            <a class="pagination__link pagination__link--current" href="#">1</a>
+                            <span class="pagination__link pagination__link--current" href="#">1</span>
                         </li>
                         <li class="pagination__item">
                             <a class="pagination__link" href="#">2</a>
@@ -363,12 +371,14 @@
 
                 <a class="footer__link" href="tel:+78128121212">+7 (812) 812-12-12</a>
 
-                <a class="footer__link" href="https://htmlacademy.ru/intensive/htmlcss">
-                    <img class="footer__img-logo" src="images/html-academy-logo.svg" width="115" height="33"
-                        alt="Логотип HTML Academy">
+                <a class="footer__link footer__link-logo" href="https://htmlacademy.ru/intensive/htmlcss">
+
                 </a>
             </footer>
         </div>
+
+        <script src="js/range.js" defer></script>
+
     </body>
 
 </html>
