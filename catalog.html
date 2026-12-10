@@ -5,7 +5,8 @@
         <meta charset="utf-8">
         <title>HTML Academy: Каталог Седона</title>
         <link rel="icon" href="favicon.ico">
-        <link rel="stylesheet" sizes="32x32" href="styles/styles.css">
+        <link rel="stylesheet" href="styles/styles.css">
+
     </head>
 
     <body>
@@ -33,7 +34,7 @@
                 <nav class="nav-user">
                     <ul class="nav-user__list">
                         <li class="nav-user__item">
-                            <a class="nav-user__link nav-user__link--search" href="#"><span
+                            <a class="nav-user__link nav-user__link--search ever-btn" href="#"><span
                                     class="visually-hidden">Поиск по сайту</span></a>
                         </li>
                         <li class="nav-user__item">
@@ -146,11 +147,11 @@
 
 
                             <div class="form__range range">
-                                <input class="range__input range__input--min" type="range" min="0" max="9000"
-                                    value="300">
+                                <input class="range__input range__input--min" type="range" min="0" max="11540"
+                                    value="0">
 
-                                <input class="range__input range__input--max" type="range" min="0" max="9000"
-                                    value="6900">
+                                <input class="range__input range__input--max" type="range" min="0" max="11540"
+                                    value="9000">
                             </div>
 
                         </fieldset>
@@ -175,8 +176,8 @@
 
                         <ul class="catalog__view view">
                             <li class="view__item">
-                                <a class="view__link view__link--tile view__link--current" href="catalog.html?view=tile"
-                                    aria-current="">
+                                <a class="view__link view__link--tile view__link--current"
+                                    href="catalog.html?view=tile">
                                     <span class="visually-hidden">Показать карточками</span>
                                 </a>
                             </li>
@@ -312,7 +313,7 @@
 
                     <ul class="catalog__pagination pagination">
                         <li class="pagination__item">
-                            <span class="pagination__link pagination__link--current" href="#">1</span>
+                            <span class="pagination__link pagination__link--current">1</span>
                         </li>
                         <li class="pagination__item">
                             <a class="pagination__link" href="#">2</a>
@@ -324,7 +325,7 @@
                             <a class="pagination__link" href="#">4</a>
                         </li>
                         <li class="pagination__item">
-                            <a class="pagination__link pagination__link--more" href="#">...</a>
+                            <span class="pagination__link pagination__link--more" href="#">...</span>
                         </li>
                         <li class="pagination__item">
                             <a class="pagination__link" href="#">10</a>
@@ -342,7 +343,7 @@
                         <label class="visually-hidden" for="email">Поле ввода для имейла
                         </label>
                         <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email"
-                            required />
+                            required>
 
                         <button class="form-sub__button button" type="submit">Подписаться</button>
                     </form>
@@ -353,31 +354,32 @@
                 <ul class="footer__nav social-list">
                     <li class="social-list__item">
                         <a class="social-list__link social-list__link--vk" href="https://vk.com/htmlacademy">
-                            <span class="visually-hidden">Ссылка на ВКонтакте</span>
+                            <span class="visually-hidden">Ссылка на вконтакте</span>
                         </a>
                     </li>
                     <li class="social-list__item">
                         <a class="social-list__link social-list__link--tg" href="https://t.me/htmlacademy">
-                            <span class="visually-hidden">Ссылка на Телеграм</span>
+                            <span class="visually-hidden">Ссылка на телеграм</span>
                         </a>
                     </li>
                     <li class="social-list__item">
                         <a class="social-list__link social-list__link--youtube"
                             href="https://www.youtube.com/user/htmlacademyru">
-                            <span class="visually-hidden">Ссылка на YouTube</span>
+                            <span class="visually-hidden">Ссылка на ютуб</span>
                         </a>
                     </li>
                 </ul>
-
-                <a class="footer__link" href="tel:+78128121212">+7 (812) 812-12-12</a>
-
+                <a class="footer__link" href="tel:+78128121212">+7 (812) 812-12-12
+                    <span class="visually-hidden">Горячая линия Седоны</span>
+                </a>
                 <a class="footer__link footer__link-logo" href="https://htmlacademy.ru/intensive/htmlcss">
-
+                    <span class="visually-hidden">Ссылка на разработчика сайта</span>
                 </a>
             </footer>
         </div>
 
         <script src="js/range.js" defer></script>
+        <script src="js/modal.js"></script>
 
     </body>
 

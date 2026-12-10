@@ -2,18 +2,17 @@
 <html lang="ru">
 
   <head>
-    <meta charset="utf-8" />
+    <meta charset="utf-8">
     <title>HTML Academy: Седона</title>
-    <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" sizes="32x32" href="styles/styles.css" />
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="styles/styles.css">
   </head>
 
   <body>
     <div class="page">
       <header class="header">
         <a class="logo-link" href="index.html">
-          <img class="logo-link__img" src="images/logo-sedona.svg" width="140" height="70"
-            alt="Логотип города Седона" />
+          <img class="logo-link__img" src="images/logo-sedona.svg" width="140" height="70" alt="Логотип города Седона">
         </a>
         <nav class="nav">
           <ul class="nav__list">
@@ -31,7 +30,7 @@
         <nav class="nav-user">
           <ul class="nav-user__list">
             <li class="nav-user__item">
-              <a class="nav-user__link nav-user__link--search" href="#"><span class="visually-hidden">Поиск по
+              <a class="nav-user__link nav-user__link--search ever-btn" href="#"><span class="visually-hidden">Поиск по
                   сайту</span></a>
             </li>
             <li class="nav-user__item">
@@ -50,12 +49,12 @@
             Welcome to the gorgeous Sedona, because the Grand Canyon sucks!
           </h1>
           <img class="hero__img" src="images/welcome.svg" width="458" height="352"
-            alt="Welcome to the gorgeous Sedona, because the Grand Canyon sucks!" />
+            alt="Welcome to the gorgeous Sedona, because the Grand Canyon sucks!">
         </section>
 
         <section class="features">
           <h2 class="features__title title">
-            Седона — небольшой городок в Аризоне,<br />
+            Седона — небольшой городок в Аризоне,<br>
             заслуживающий большего!
           </h2>
           <p class="features__text text">
@@ -70,7 +69,7 @@
                 </p>
               </div>
               <img class="features-list__img" src="images/view-city.jpg" width="800" height="385"
-                alt="Вид из гостиницы" />
+                alt="Вид из гостиницы">
             </li>
             <li class="features-list__item features-list__item--normal">
               <div class="features-list__wrraper features-list__wrraper--light">
@@ -103,8 +102,7 @@
                   Да, по нему можно пройти! Если вы осмелитесь, разумеется
                 </p>
               </div>
-              <img class="features-list__img" src="images/view-desert.jpg" width="800" height="385"
-                alt="Вид на каньон" />
+              <img class="features-list__img" src="images/view-desert.jpg" width="800" height="385" alt="Вид на каньон">
             </li>
           </ul>
         </section>
@@ -147,7 +145,7 @@
             Укажите предполагаемые даты поездки,<br>и мы покажем вам лучшие
             предложения гостиниц в Седоне
           </p>
-          <button class="search__link button" type="button">
+          <button class="search__link button ever-btn" type="button">
             ПОИСК ГОСТИНИЦЫ В седоне
           </button>
         </section>
@@ -160,7 +158,7 @@
           <form class="subscription__form form-sub" action="https://echo.htmlacademy.ru/" method="post">
             <label class="visually-hidden" for="email">Поле ввода для имейла
             </label>
-            <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email" required />
+            <input class="form-sub__input" placeholder="Ваш e-mail" name="email" id="email" type="email" required>
             <button class="form-sub__button button" type="submit">
               Подписаться
             </button>
@@ -186,15 +184,73 @@
             </a>
           </li>
         </ul>
-        <a class="footer__link" href="tel:+78128121212">+7 (812) 812-12-12</a>
+        <a class="footer__link" href="tel:+78128121212">+7 (812) 812-12-12
+          <span class="visually-hidden">Горячая линия Седоны</span>
+        </a>
         <a class="footer__link footer__link-logo" href="https://htmlacademy.ru/intensive/htmlcss">
-
+          <span class="visually-hidden">Ссылка на разработчика сайта</span>
         </a>
       </footer>
     </div>
 
-    <script src="js/range.js" defer></script>
+    <div class="modal-wrraper modal-wrraper--close">
+      <div class="modal-inner">
+        <button class="modal-inner__close" type="button">
+          <span class="visually-hidden">Закрыть окно</span>
+        </button>
+        <section class="modal">
+          <h2 class="modal__title title">Поиск гостиницы в Седоне</h2>
+          <form class="modal__form form-modal" action="https://echo.htmlacademy.ru/" method="post">
+            <fieldset class="form-modal__date date">
+              <legend class="visually-hidden">Даты проживания</legend>
+              <div class="date__wrraper">
 
+                <label class="date__label" for="date-arrival">Дата заезда:</label>
+                <input class="date__input" name="date-arrival" id="date-arrival" type="text" value="27 апреля 2020"
+                  required>
+              </div>
+              <span class="date__hint date__hint--error">Мы не можем отправить вас в прошлое.</span>
+
+              <div class="date__wrraper">
+                <label class="date__label" for="date-departure">Дата выезда:</label>
+                <input class="date__input date__input--departure" name="date-departure" id="date-departure" type="text"
+                  value="1 сентября 2023" required>
+              </div>
+              <span class="date__hint">На эти даты есть свободные номера. Пока есть.</span>
+
+            </fieldset>
+
+            <fieldset class="form-modal__guests guests">
+              <legend class="visually-hidden">Количество гостей</legend>
+              <div class="guests__wrraper">
+                <label class="guests__label" for="adults">Взрослые:</label>
+                <button class="guests__button guests__button--minus" type="button"></button>
+                <input class="guests__input" name="adults" id="adults" type="number" min="1" value="2" max="10"
+                  required>
+                <button class="guests__button guests__button--plus" type="button"></button>
+              </div>
+              <div class="guests__wrraper">
+                <label class="guests__label" for="children">Дети:</label>
+                <div class="guests__tooltip">
+                  <div class="tooltip">
+                    <p class="tooltip__text">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18
+                      лет. Дети до 6 лет размещаются бесплатно.</p>
+                  </div>
+                </div>
+
+                <button class="guests__button guests__button--minus" type="button"></button>
+                <input class="guests__input" name="children" id="children" type="number" min="0" max="10" value="2"
+                  required>
+                <button class="guests__button guests__button--plus" type="button"></button>
+              </div>
+            </fieldset>
+
+            <button class="form-modal__button button" type="submit">Найти</button>
+          </form>
+        </section>
+      </div>
+    </div>
+    <script src="js/modal.js"></script>
   </body>
 
 </html>
