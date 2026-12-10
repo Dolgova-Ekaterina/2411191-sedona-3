@@ -377,7 +377,64 @@
                 </a>
             </footer>
         </div>
+        <div class="modal-wrraper modal-wrraper--close">
+            <div class="modal-inner">
+                <button class="modal-inner__close" type="button">
+                    <span class="visually-hidden">Закрыть окно</span>
+                </button>
+                <section class="modal">
+                    <h2 class="modal__title title">Поиск гостиницы в Седоне</h2>
+                    <form class="modal__form form-modal" action="https://echo.htmlacademy.ru/" method="post">
+                        <fieldset class="form-modal__date date">
+                            <legend class="visually-hidden">Даты проживания</legend>
+                            <div class="date__wrraper">
 
+                                <label class="date__label" for="date-arrival">Дата заезда:</label>
+                                <input class="date__input" name="date-arrival" id="date-arrival" type="text"
+                                    value="27 апреля 2020" required>
+                            </div>
+                            <span class="date__hint date__hint--error">Мы не можем отправить вас в прошлое.</span>
+
+                            <div class="date__wrraper">
+                                <label class="date__label" for="date-departure">Дата выезда:</label>
+                                <input class="date__input date__input--departure" name="date-departure"
+                                    id="date-departure" type="text" value="1 сентября 2023" required>
+                            </div>
+                            <span class="date__hint">На эти даты есть свободные номера. Пока есть.</span>
+
+                        </fieldset>
+
+                        <fieldset class="form-modal__guests guests">
+                            <legend class="visually-hidden">Количество гостей</legend>
+                            <div class="guests__wrraper">
+                                <label class="guests__label" for="adults">Взрослые:</label>
+                                <button class="guests__button guests__button--minus" type="button"></button>
+                                <input class="guests__input" name="adults" id="adults" type="number" min="1" value="2"
+                                    max="10" required>
+                                <button class="guests__button guests__button--plus" type="button"></button>
+                            </div>
+                            <div class="guests__wrraper">
+                                <label class="guests__label" for="children">Дети:</label>
+                                <div class="guests__tooltip">
+                                    <div class="tooltip">
+                                        <p class="tooltip__text">Укажите количество детей, которые будут с вами, возраст
+                                            которых от 6 до 18
+                                            лет. Дети до 6 лет размещаются бесплатно.</p>
+                                    </div>
+                                </div>
+
+                                <button class="guests__button guests__button--minus" type="button"></button>
+                                <input class="guests__input" name="children" id="children" type="number" min="0"
+                                    max="10" value="2" required>
+                                <button class="guests__button guests__button--plus" type="button"></button>
+                            </div>
+                        </fieldset>
+
+                        <button class="form-modal__button button" type="submit">Найти</button>
+                    </form>
+                </section>
+            </div>
+        </div>
         <script src="js/range.js" defer></script>
         <script src="js/modal.js"></script>
 
